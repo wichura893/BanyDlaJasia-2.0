@@ -1,0 +1,9 @@
+services:
+  - type: worker
+    name: discord-bot-straznik
+    runtime: node
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: DISCORD_BOT_TOKEN
+        sync: false
